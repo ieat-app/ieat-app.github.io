@@ -9,14 +9,14 @@
 <body>
 <main>
 <h1>IEat Privacy Policy</h1>
-<p class="muted">Effective 2026-11-15</p>
+<p class="muted">Effective 2026-11-22</p>
 <nav><a href="#en">English</a><a href="#zh-hant">繁體中文</a><a href="#ja">日本語</a><a href="support.html">Support / 支援 / サポート</a></nav>
 
 <section class="lang" id="en" lang="en">
 <p>IEat is a food diary for iPhone made by Tang Benjamin Tsz Ho. This policy explains what happens to your information when you use IEat.</p>
 <h2>In short</h2>
 <ul>
-<li><strong>No account, no sign-in.</strong> We can't see your diary, photos or places. If you turn on Cloud AI, the photo or text for each request passes through our server to OpenAI to get an answer; we keep only a random device ID and a count of your uses.</li>
+<li><strong>No account, no sign-in.</strong> We can't see your diary, photos or places. If you turn on Cloud AI, the photo or text for each request passes through our server to Microsoft Azure OpenAI to get an answer; we keep only a random device ID and a count of your uses.</li>
 <li><strong>No ads, no analytics, no tracking.</strong> IEat contains no advertising, analytics or tracking code, and doesn't follow you across other apps or websites.</li>
 <li><strong>Your diary stays on your iPhone</strong>, and in your own iCloud if you turn on iCloud Sync.</li>
 <li><strong>AI runs on your iPhone by default.</strong> Cloud AI and Apple's cloud model are used only if you allow them.</li>
@@ -36,7 +36,7 @@
 <ul>
 <li><strong>On your iPhone (the default):</strong> this uses Apple Intelligence and Apple's on-device text and image recognition. Your photos and text never leave your iPhone.</li>
 <li><strong>Apple Cloud (optional, where your iPhone supports it):</strong> if you choose Apple Cloud in Settings › AI › AI Model, the photo and text for each request are sent to Apple's Private Cloud Compute to get better answers. Apple says data sent there is used only for your request and isn't stored or made accessible to Apple. If the cloud can't answer, IEat uses the on-device model instead. You can switch back to On This iPhone at any time.</li>
-<li><strong>Cloud AI (optional, asks first):</strong> IEat asks before it first uses Cloud AI. If you allow it, the photo (made smaller) or text for each request, such as a dish photo or the caption of a post you saved, is sent over an encrypted connection to IEat's server (run on Cloudflare) and on to OpenAI, which returns the answer. Our server doesn't keep your photos or text. OpenAI doesn't use them to train its models and may keep them for up to 30 days to detect abuse, under its API data policy. To count your monthly uses, our server keeps a random ID made by the app (not linked to your name, email or Apple Account), your monthly use count and short fingerprints of your last 30 photos (so asking again about the same photo isn't counted twice). If you have IEat Pro, the app also sends your subscription's transaction ID so our server can check your plan with Apple. You can turn Cloud AI off in Settings › AI › AI Model at any time.</li>
+<li><strong>Cloud AI (optional, asks first):</strong> IEat asks before it first uses Cloud AI. If you allow it, the photo (made smaller) or text for each request, such as a dish photo or the caption of a post you saved, is sent over an encrypted connection to IEat's server (run on Cloudflare) and on to Microsoft Azure OpenAI, which returns the answer. Our server doesn't keep your photos or text. Microsoft doesn't use them to train models and may keep them for up to 30 days to detect abuse, under the Azure OpenAI data policy. To count your monthly uses, our server keeps a random ID made by the app (not linked to your name, email or Apple Account), your monthly use count and short fingerprints of your last 30 photos (so asking again about the same photo isn't counted twice). If you have IEat Pro, the app also sends your subscription's transaction ID so our server can check your plan with Apple. To watch costs and improve the plans, our server also keeps counts that don't identify you: the kind of request, plan, country, app version and how much AI it used. You can turn Cloud AI off in Settings › AI › AI Model at any time.</li>
 <li><strong>Videos you share:</strong> to find the dishes and restaurants mentioned in a food video, IEat listens to it on your iPhone with Apple's on-device speech recognition. The audio isn't sent anywhere.</li>
 </ul>
 <h2>Links you share to IEat</h2>
@@ -71,7 +71,7 @@
 <p>IEat 是由 Tang Benjamin Tsz Ho 製作的 iPhone 美食日記。本政策說明你使用 IEat 時，你的資料會如何處理。</p>
 <h2>重點</h2>
 <ul>
-<li><strong>沒有帳號、沒有登入。</strong>我們看不到你的日記、相片或地點。如果你開啟雲端 AI，每次請求的相片或文字會經我們的伺服器傳到 OpenAI 以取得答案；我們只保留一個隨機的裝置 ID 和你的使用次數。</li>
+<li><strong>沒有帳號、沒有登入。</strong>我們看不到你的日記、相片或地點。如果你開啟雲端 AI，每次請求的相片或文字會經我們的伺服器傳到 Microsoft Azure OpenAI 以取得答案；我們只保留一個隨機的裝置 ID 和你的使用次數。</li>
 <li><strong>沒有廣告、沒有分析、沒有追蹤。</strong>IEat 不含任何廣告、分析或追蹤程式碼，也不會跨 App 或網站追蹤你。</li>
 <li><strong>你的日記留在你的 iPhone</strong>；若開啟 iCloud 同步，則會再存一份到你自己的 iCloud。</li>
 <li><strong>AI 預設在你的 iPhone 上運行。</strong>只有在你允許時，才會使用雲端 AI 及 Apple 的雲端模型。</li>
@@ -91,7 +91,7 @@
 <ul>
 <li><strong>在你的 iPhone 上（預設）：</strong>使用 Apple Intelligence 及 Apple 的裝置端文字與圖像辨識。你的相片與文字不會離開你的 iPhone。</li>
 <li><strong>Apple 雲端（選用，如這部 iPhone 支援）：</strong>若你在「設定 › AI › AI 模型」選擇 Apple 雲端，每次請求的相片與文字會送到 Apple 的 Private Cloud Compute 以取得更好的答案。Apple 表示傳送到該處的資料只用於你的請求，不會被儲存，Apple 也無法存取。如果雲端無法回答，IEat 會改用裝置端模型。你可隨時切換回「在這部 iPhone 上」。</li>
-<li><strong>雲端 AI（選用，會先詢問）：</strong>IEat 第一次使用雲端 AI 前會先問你。如果你允許，每次請求的相片（已縮小）或文字，例如菜式相片或你儲存的帖文說明，會經加密連線傳到 IEat 的伺服器（在 Cloudflare 上運行），再轉給 OpenAI 取得答案。我們的伺服器不會保存你的相片或文字。OpenAI 不會用它們訓練模型，並可能依其 API 資料政策保留最多 30 日以偵測濫用。為了計算每月使用次數，我們的伺服器會保存一個由 App 產生的隨機 ID（與你的姓名、電郵或 Apple 帳號無關）、你的每月使用次數，以及最近 30 張相片的簡短指紋（同一張相片再問一次不會重複計算）。如果你有 IEat Pro，App 亦會傳送你訂閱的交易 ID，讓我們的伺服器向 Apple 確認你的方案。你可隨時在「設定 › AI › AI 模型」關閉雲端 AI。</li>
+<li><strong>雲端 AI（選用，會先詢問）：</strong>IEat 第一次使用雲端 AI 前會先問你。如果你允許，每次請求的相片（已縮小）或文字，例如菜式相片或你儲存的帖文說明，會經加密連線傳到 IEat 的伺服器（在 Cloudflare 上運行），再轉給 Microsoft Azure OpenAI 取得答案。我們的伺服器不會保存你的相片或文字。Microsoft 不會用它們訓練模型，並可能依 Azure OpenAI 資料政策保留最多 30 日以偵測濫用。為了計算每月使用次數，我們的伺服器會保存一個由 App 產生的隨機 ID（與你的姓名、電郵或 Apple 帳號無關）、你的每月使用次數，以及最近 30 張相片的簡短指紋（同一張相片再問一次不會重複計算）。如果你有 IEat Pro，App 亦會傳送你訂閱的交易 ID，讓我們的伺服器向 Apple 確認你的方案。為了掌握成本和改善方案，我們的伺服器亦會保存無法識別你身分的統計數字：請求類型、方案、國家或地區、App 版本及使用了多少 AI。你可隨時在「設定 › AI › AI 模型」關閉雲端 AI。</li>
 <li><strong>你分享的影片：</strong>為了找出美食影片中提到的菜式與餐廳，IEat 會用 Apple 的裝置端語音辨識，在你的 iPhone 上聆聽影片。音訊不會傳送到任何地方。</li>
 </ul>
 <h2>你分享給 IEat 的連結</h2>
@@ -126,7 +126,7 @@
 <p>IEat は Tang Benjamin Tsz Ho が提供する iPhone 用の食べ物日記です。本ポリシーは、IEat をご利用いただく際にお客様の情報がどのように扱われるかを説明します。</p>
 <h2>要点</h2>
 <ul>
-<li><strong>アカウントもサインインもありません。</strong>お客様の日記、写真、場所を私たちが見ることはできません。クラウド AI をオンにすると、リクエストごとの写真またはテキストが回答を得るために私たちのサーバーを経由して OpenAI に送られます。私たちが保存するのは、ランダムなデバイス ID と使用回数だけです。</li>
+<li><strong>アカウントもサインインもありません。</strong>お客様の日記、写真、場所を私たちが見ることはできません。クラウド AI をオンにすると、リクエストごとの写真またはテキストが回答を得るために私たちのサーバーを経由して Microsoft Azure OpenAI に送られます。私たちが保存するのは、ランダムなデバイス ID と使用回数だけです。</li>
 <li><strong>広告、分析、トラッキングはありません。</strong>IEat には広告・分析・トラッキングのコードが含まれておらず、他の App やウェブサイトをまたいでお客様を追跡しません。</li>
 <li><strong>日記は iPhone の中に保存されます。</strong>iCloud 同期をオンにした場合は、ご自身の iCloud にも保存されます。</li>
 <li><strong>AI は初期設定では iPhone 上で動作します。</strong>クラウド AI と Apple のクラウドモデルは、お客様が許可した場合にのみ使われます。</li>
@@ -146,7 +146,7 @@
 <ul>
 <li><strong>iPhone 上（初期設定）：</strong>Apple Intelligence と Apple のデバイス上のテキスト・画像認識を使います。写真やテキストが iPhone の外に出ることはありません。</li>
 <li><strong>Apple クラウド（任意、対応している iPhone のみ）：</strong>「設定 › AI › AI モデル」で Apple クラウドを選ぶと、リクエストごとの写真とテキストが、より良い回答のために Apple の Private Cloud Compute に送られます。Apple によれば、そこに送られたデータはお客様のリクエストにのみ使われ、保存されず、Apple も内容にアクセスできません。クラウドが答えられない場合は、デバイス上のモデルを使います。いつでも「この iPhone 上」に戻せます。</li>
-<li><strong>クラウド AI（任意、事前に確認）：</strong>IEat はクラウド AI を初めて使う前に確認します。許可すると、リクエストごとの写真（縮小したもの）またはテキスト（料理の写真や保存した投稿のキャプションなど）が、暗号化された接続で IEat のサーバー（Cloudflare 上で動作）に送られ、OpenAI に転送されて回答が返されます。私たちのサーバーは写真やテキストを保存しません。OpenAI はそれらをモデルの学習に使わず、API のデータポリシーに基づき不正利用の検出のため最大30日間保持する場合があります。毎月の使用回数を数えるため、私たちのサーバーは App が作成したランダムな ID（お客様の名前、メール、Apple アカウントとは結び付きません）、毎月の使用回数、直近30枚の写真の短い識別値（同じ写真を再度尋ねても二重に数えないため）を保存します。IEat Pro をお持ちの場合は、プランを Apple に確認するため、サブスクリプションのトランザクション ID も送信されます。クラウド AI は「設定 › AI › AI モデル」でいつでもオフにできます。</li>
+<li><strong>クラウド AI（任意、事前に確認）：</strong>IEat はクラウド AI を初めて使う前に確認します。許可すると、リクエストごとの写真（縮小したもの）またはテキスト（料理の写真や保存した投稿のキャプションなど）が、暗号化された接続で IEat のサーバー（Cloudflare 上で動作）に送られ、Microsoft Azure OpenAI に転送されて回答が返されます。私たちのサーバーは写真やテキストを保存しません。Microsoft はそれらをモデルの学習に使わず、Azure OpenAI のデータポリシーに基づき不正利用の検出のため最大30日間保持する場合があります。毎月の使用回数を数えるため、私たちのサーバーは App が作成したランダムな ID（お客様の名前、メール、Apple アカウントとは結び付きません）、毎月の使用回数、直近30枚の写真の短い識別値（同じ写真を再度尋ねても二重に数えないため）を保存します。IEat Pro をお持ちの場合は、プランを Apple に確認するため、サブスクリプションのトランザクション ID も送信されます。コストの把握とプランの改善のため、私たちのサーバーは個人を特定できない集計値（リクエストの種類、プラン、国または地域、App のバージョン、AI の使用量）も保存します。クラウド AI は「設定 › AI › AI モデル」でいつでもオフにできます。</li>
 <li><strong>共有した動画：</strong>食べ物の動画に出てくる料理やお店を見つけるため、Apple のデバイス上の音声認識で iPhone 内で音声を聞き取ります。音声がどこかに送信されることはありません。</li>
 </ul>
 <h2>IEat に共有するリンク</h2>
